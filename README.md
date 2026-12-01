@@ -29,4 +29,3 @@ python3 experiment.py /path/to/ddxplus-raw
 - `metrics.json` 保存准确率、宏平均召回率和混淆矩阵。矩阵的行是测试标签，列是预测类别，类别顺序见 `model.js`。
 - `cases.json` 保存八个测试病例的证据、标签和后验。
 
-课程参考 [AIIntroduceCourse 第四章](https://github.com/Interstellar6/AIIntroduceCourse/tree/e0c3914378c9dfc0ecfc266fcd07d02798e33eed/ch4-kr)。数据来源 [DDXPlus 原项目](https://github.com/mila-iqia/ddxplus)。原始 CSV 放在课程提供的数据目录。
