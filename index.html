@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>贝叶斯证据实验室</title><link rel="stylesheet" href="style.css"><script defer src="model.js"></script><script defer src="app.js"></script></head>
+<body><header><main><strong>DDXPlus</strong><span>知识表达与推理</span></main></header>
+<main><h1>贝叶斯证据实验室</h1><p class="lead">改变一个观察结果，查看五种疾病在模拟数据中的后验排序。</p>
+<div class="layout"><section><div class="bar"><h2>病例证据</h2><button id="reset">全部设为未知</button></div>
+<p>未知表示未观察。选择“有”或“无”会更新右侧结果。</p>
+<div class="examples"><span>演示组合</span><button id="sample">咳嗽、咳痰</button><button id="change">加入咽痛</button></div>
+<label class="testcase">测试集病例 <select id="testcase"></select></label><p id="reference" hidden></p><div id="features"></div></section>
+<aside><section><h2>后验排序</h2><p id="count"></p><p id="trace"></p><details><summary>查看每类的对数得分</summary><div id="scores"></div></details><div id="ranks" aria-live="polite"></div><small>仅用于合成病例分类实验。数值表示限定五类、给定证据下的模型输出。</small></section>
+<section><h2>前两名为何有差距</h2><p id="pair"></p><div id="details"></div></section></aside></div><section class="network"><h2>网络结构与证据状态</h2><div class="root">疾病 D · 五个取值</div><p>↓ 每项证据的父节点均为 D</p><div id="nodes"></div></section></main></body></html>
